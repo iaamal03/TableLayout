@@ -1,0 +1,91 @@
+<TableLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E3F2FD"
+    android:padding="16dp"
+    android:stretchColumns="*">
+
+    <!-- Judul -->
+    <TableRow>
+        <TextView
+            android:layout_span="3"
+            android:text="GAME LEVEL"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:gravity="center"
+            android:padding="12dp"/>
+    </TableRow>
+
+    <!-- Header -->
+    <TableRow android:background="#90CAF9">
+        <TextView
+            android:text="Level"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:textColor="#0D47A1"/>
+
+        <TextView
+            android:text="Misi"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:textColor="#0D47A1"/>
+
+        <TextView
+            android:text="Aksi"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:textColor="#0D47A1"/>
+    </TableRow>
+
+    <!-- Row 1 -->
+    <TableRow android:background="#BBDEFB">
+        <TextView
+            android:text="1"
+            android:padding="8dp"
+            android:textColor="#000"/>
+
+        <TextView
+            android:text="Mulai game"
+            android:padding="8dp"/>
+
+        <Button
+            android:text="Play"
+            android:backgroundTint="#42A5F5"
+            android:textColor="#FFF"/>
+    </TableRow>
+
+    <!-- Row 2 -->
+    <TableRow android:background="#E3F2FD">
+        <TextView
+            android:text="2"
+            android:padding="8dp"/>
+
+        <TextView
+            android:text="Level sedang"
+            android:padding="8dp"/>
+
+        <Button
+            android:text="Play"
+            android:backgroundTint="#64B5F6"
+            android:textColor="#FFF"/>
+    </TableRow>
+
+    <!-- Row 3 -->
+    <TableRow android:background="#BBDEFB">
+        <TextView
+            android:text="3"
+            android:padding="8dp"/>
+
+        <TextView
+            android:text="Level sulit"
+            android:padding="8dp"/>
+
+        <Button
+            android:text="Play"
+            android:backgroundTint="#1E88E5"
+            android:textColor="#FFF"/>
+    </TableRow>
+
+</TableLayout>
